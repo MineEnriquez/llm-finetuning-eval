@@ -4,3 +4,4 @@ datasets
 peft
 evaluate
 accelerate
+pandas
